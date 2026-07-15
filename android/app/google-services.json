@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "730459819801",
+    "project_id": "kitchen-ai-eb36f",
+    "storage_bucket": "kitchen-ai-eb36f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:730459819801:android:e51fa919c017a77d44ff88",
+        "android_client_info": {
+          "package_name": "com.example.kitchen_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDa2TeT0wB70OEcl1v48nM72m9GMoN3Gg4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:730459819801:android:9426392f05a0a00944ff88",
+        "android_client_info": {
+          "package_name": "com.monkeyVibe.kitchen_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDa2TeT0wB70OEcl1v48nM72m9GMoN3Gg4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
